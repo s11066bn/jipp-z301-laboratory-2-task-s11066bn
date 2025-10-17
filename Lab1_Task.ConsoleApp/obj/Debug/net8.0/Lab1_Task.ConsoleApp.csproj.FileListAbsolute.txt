@@ -1,0 +1,5 @@
+C:\Users\root\source\repos\s11066bn\jipp-z301-laboratory-1-task-s11066bn\src\Lab1_Task\Lab1_Task.ConsoleApp\Lab1_Task.ConsoleApp\obj\Debug\net8.0\Lab1_Task.ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\root\source\repos\s11066bn\jipp-z301-laboratory-1-task-s11066bn\src\Lab1_Task\Lab1_Task.ConsoleApp\Lab1_Task.ConsoleApp\obj\Debug\net8.0\Lab1_Task.ConsoleApp.AssemblyInfoInputs.cache
+C:\Users\root\source\repos\s11066bn\jipp-z301-laboratory-1-task-s11066bn\src\Lab1_Task\Lab1_Task.ConsoleApp\Lab1_Task.ConsoleApp\obj\Debug\net8.0\Lab1_Task.ConsoleApp.AssemblyInfo.cs
+C:\Users\root\source\repos\s11066bn\jipp-z301-laboratory-1-task-s11066bn\src\Lab1_Task\Lab1_Task.ConsoleApp\Lab1_Task.ConsoleApp\obj\Debug\net8.0\Lab1_Task.ConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\root\source\repos\s11066bn\jipp-z301-laboratory-1-task-s11066bn\src\Lab1_Task\Lab1_Task.ConsoleApp\Lab1_Task.ConsoleApp\obj\Debug\net8.0\Lab1_Task.ConsoleApp.sourcelink.json
