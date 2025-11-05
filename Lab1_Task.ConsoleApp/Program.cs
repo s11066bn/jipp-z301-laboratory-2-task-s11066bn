@@ -7,6 +7,10 @@ namespace Lab1_Task.ConsoleApp
     {
         static void Main(string[] args)
         {
+            var c1 = new Customer("Jan", "Kowalski", "jan.kowslaki@example.com", "02834723086", "Warszawa");
+            var c1 = new Customer("Anna", "Nowak", "anna.nowak@example.com", "92380692037", "Wrocław");
+            var c1 = new Customer("Firma", "XYZ", "kontakt@firma.pl", "283740823674", "Kraków");
+
             var a1 = new BankAccount("PL-001", "Jan Kowalski", "PLN", 1000m);
             var a1 = new BankAccount("PL-002", "Anna Nowak", "PLN", 250m);
             var a1 = new BankAccount("PL-003", "Firma XYZ", "PLN", 0m);
